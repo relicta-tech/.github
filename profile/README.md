@@ -64,5 +64,5 @@ Relicta is built for teams that want speed **and** confidence, automation **and*
 ---
 
 <div align="center">
-  <a href="https://relicta.tech">Website</a> · <a href="https://docs.relicta.tech">Documentation</a> · <a href="https://github.com/relicta-tech/relicta/issues">Issues</a>
+  <a href="https://relicta.klarlabs.de">Website</a> · <a href="https://relicta-docs.klarlabs.de/">Documentation</a> · <a href="https://github.com/relicta-tech/relicta/issues">Issues</a>
 </div>
